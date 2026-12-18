@@ -1,0 +1,6 @@
+{
+  "name": "CraftForge Studio",
+  "description": "Criador completo de mods e add-ons para Minecraft Java e Bedrock Edition com prévia 3D de criaturas e villagers, aprovação visual, geração de código e download pronto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
